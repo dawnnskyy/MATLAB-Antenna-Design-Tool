@@ -72,3 +72,5 @@ disp(['The width of the feed line (Wf) is: ', num2str(W), ' mm'])
 disp(['The gap of the feed line (Gpf) is: ', num2str(g), ' mm'])
 disp(['The minimum length of ground plane is: ', num2str(Lg_min), ' mm'])
 disp(['The minimum width of ground plane is: ', num2str(Wg_min), ' mm'])
+<img width="634" height="488" alt="image" src="https://github.com/user-attachments/assets/15a0f156-3a82-410c-bf7f-4690db895f22" />
+
